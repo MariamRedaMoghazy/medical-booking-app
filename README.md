@@ -2,7 +2,7 @@
 
 A small medical appointment booking application built with React. Patients can browse doctors, search and filter by specialty, view doctor details, book an appointment, and manage (reschedule or cancel) their appointments.
 
-**Student:** Mariam Reda Moghazy (مريم رضا مغازي)
+**Student:** Mariam Reda Moghazy
 **Course:** ITI Menofya — DotNet Belts T25/26 — React Project
 
 ## Features
